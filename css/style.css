@@ -314,7 +314,6 @@ img {
         padding: 35px 15px;
     }
 }
-EOF
 /* ===== ВНУТРЕННИЕ СТРАНИЦЫ LUMI STUDIO ===== */
 
 body:not([data-page="home"]) main {

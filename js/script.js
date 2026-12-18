@@ -12,7 +12,7 @@ if (app) {
                 <a href="pages/studios.html">Залы</a>
                 <a href="pages/contacts.html">Контакты</a>
             </nav>
-            <a href="pages/order.html" class="header-button">Записаться</a>
+            <a href="pages/order.html" class="header-button">Заказать мероприятие</a>
         </header>
 
         <main>

@@ -3,8 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Услуги — LUMI STUDIO</title>
+    <title>Наши услуги — LUMI STUDIO</title>
     <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .service-filters {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px;
+            padding: 20px;
+        }
+        .filter-button {
+            padding: 12px 22px;
+            border: 1px solid #333;
+            background: transparent;
+            color: inherit;
+            cursor: pointer;
+            border-radius: 30px;
+            font: inherit;
+        }
+        .filter-button.active,
+        .filter-button:hover {
+            background: #333;
+            color: white;
+        }
+        .service-card[hidden] {
+            display: none !important;
+        }
+    </style>
 </head>
 <body>
 
@@ -18,7 +44,7 @@
         <a href="studios.html">Залы</a>
         <a href="contacts.html">Контакты</a>
     </nav>
-    <a href="order.html" class="header-button">Записаться</a>
+    <a href="order.html" class="header-button">Заказать мероприятие</a>
 </header>
 
 <main>
@@ -28,46 +54,60 @@
         <p>Выберите формат съёмки, который подходит именно вам.</p>
     </section>
 
-    <section class="services-list">
-        <article class="service-card">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Портретная фотосессия">
-            <div class="service-info">
-                <p class="eyebrow">01 / PHOTOSHOOT</p>
-                <h2>Портретная съёмка</h2>
-                <p>Индивидуальная фотосессия, которая подчеркнёт вашу индивидуальность и настроение.</p>
-                <strong>от 3 500 ₽</strong>
-            </div>
-        </article>
+    <section class="services-page">
+        <div class="service-filters">
+            <button class="filter-button active" data-filter="all">Все услуги</button>
+            <button class="filter-button" data-filter="portrait">Портретная</button>
+            <button class="filter-button" data-filter="wedding">Свадебная</button>
+            <button class="filter-button" data-filter="family">Семейная</button>
+            <button class="filter-button" data-filter="event">Мероприятия</button>
+        </div>
 
-        <article class="service-card">
-            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900" alt="Свадебная фотосессия">
-            <div class="service-info">
-                <p class="eyebrow">02 / WEDDING</p>
-                <h2>Свадебная съёмка</h2>
-                <p>Сохраним самые важные моменты вашего особенного дня.</p>
-                <strong>от 8 000 ₽</strong>
-            </div>
-        </article>
+        <div class="services-list">
+            <article class="service-card" data-category="portrait">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=900" alt="Портретная фотосессия">
+                <div class="service-info">
+                    <p class="eyebrow">01 / PHOTOSHOOT</p>
+                    <h2>Портретная съёмка</h2>
+                    <p>Индивидуальная фотосессия, которая подчеркнёт вашу индивидуальность и настроение.</p>
+                    <strong>от 3 500 ₽</strong>
+                    <a href="order.html" class="primary-button">Подробнее ↗</a>
+                </div>
+            </article>
 
-        <article class="service-card">
-            <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900" alt="Семейная фотосессия">
-            <div class="service-info">
-                <p class="eyebrow">03 / FAMILY</p>
-                <h2>Семейная съёмка</h2>
-                <p>Тёплые семейные кадры, наполненные искренними эмоциями.</p>
-                <strong>от 5 000 ₽</strong>
-            </div>
-        </article>
+            <article class="service-card" data-category="wedding">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900" alt="Свадебная фотосессия">
+                <div class="service-info">
+                    <p class="eyebrow">02 / WEDDING</p>
+                    <h2>Свадебная съёмка</h2>
+                    <p>Сохраним самые важные моменты вашего особенного дня.</p>
+                    <strong>от 8 000 ₽</strong>
+                    <a href="order.html" class="primary-button">Подробнее ↗</a>
+                </div>
+            </article>
 
-        <article class="service-card">
-            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900" alt="Съёмка мероприятий">
-            <div class="service-info">
-                <p class="eyebrow">04 / EVENTS</p>
-                <h2>Съёмка мероприятий</h2>
-                <p>Дни рождения, праздники, вечеринки и другие важные события.</p>
-                <strong>от 6 000 ₽</strong>
-            </div>
-        </article>
+            <article class="service-card" data-category="family">
+                <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900" alt="Семейная фотосессия">
+                <div class="service-info">
+                    <p class="eyebrow">03 / FAMILY</p>
+                    <h2>Семейная съёмка</h2>
+                    <p>Тёплые семейные кадры, наполненные искренними эмоциями.</p>
+                    <strong>от 5 000 ₽</strong>
+                    <a href="order.html" class="primary-button">Подробнее ↗</a>
+                </div>
+            </article>
+
+            <article class="service-card" data-category="event">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=900" alt="Съёмка мероприятий">
+                <div class="service-info">
+                    <p class="eyebrow">04 / EVENTS</p>
+                    <h2>Съёмка мероприятий</h2>
+                    <p>Дни рождения, праздники, вечеринки и другие важные события.</p>
+                    <strong>от 6 000 ₽</strong>
+                    <a href="order.html" class="primary-button">Подробнее ↗</a>
+                </div>
+            </article>
+        </div>
     </section>
 
     <section class="bottom-cta">
@@ -82,6 +122,25 @@
     <p>© 2026 LUMI STUDIO. Все права защищены.</p>
     <a href="contacts.html">Связаться с нами</a>
 </footer>
+
+<script>
+    const filterButtons = document.querySelectorAll(".filter-button");
+    const serviceCards = document.querySelectorAll(".service-card");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const category = button.dataset.filter;
+
+            filterButtons.forEach(item => item.classList.remove("active"));
+            button.classList.add("active");
+
+            serviceCards.forEach(card => {
+                card.hidden = category !== "all" &&
+                    card.dataset.category !== category;
+            });
+        });
+    });
+</script>
 
 </body>
 </html>

@@ -1,15 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Бронирование — LUMI STUDIO</title>
+    <title>Заказать мероприятие — LUMI STUDIO</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
 <header class="header">
     <a href="../index.html" class="logo">LUMI <span>STUDIO</span></a>
+
     <nav class="navigation">
         <a href="../index.html">Главная</a>
         <a href="about.html">О нас</a>
@@ -18,44 +20,76 @@
         <a href="studios.html">Залы</a>
         <a href="contacts.html">Контакты</a>
     </nav>
-    <a href="order.html" class="header-button">Записаться</a>
+
+    <a href="order.html" class="header-button">Заказать мероприятие</a>
 </header>
 
 <main>
     <section class="intro">
         <p class="eyebrow">BOOK YOUR EXPERIENCE</p>
-        <h2>Забронируйте<br><em>свой момент</em></h2>
-        <p>Заполните форму, и мы свяжемся с вами для уточнения деталей.</p>
+        <h2>Закажите<br><em>своё мероприятие</em></h2>
+        <p>Расскажите о вашем мероприятии, выберите дату и оставьте контакты. Мы свяжемся с вами для обсуждения деталей и бронирования студии.</p>
     </section>
 
     <section class="booking-section">
         <form class="booking-form" id="bookingForm">
+
             <label for="event">Тип мероприятия</label>
             <select id="event" name="event" required>
                 <option value="">Выберите мероприятие</option>
-                <option>Портретная фотосессия</option>
-                <option>Свадебная съёмка</option>
-                <option>Семейная фотосессия</option>
-                <option>Съёмка мероприятия</option>
-                <option>Аренда зала</option>
+                <option value="Портретная фотосессия">Портретная фотосессия</option>
+                <option value="Свадебная съёмка">Свадебная съёмка</option>
+                <option value="Семейная фотосессия">Семейная фотосессия</option>
+                <option value="Съёмка мероприятия">Съёмка мероприятия</option>
+                <option value="Аренда зала">Аренда зала</option>
             </select>
 
             <label for="fullname">Ваше имя</label>
-            <input id="fullname" name="fullname" type="text" placeholder="Введите имя" required>
+            <input
+                    id="fullname"
+                    name="fullname"
+                    type="text"
+                    placeholder="Введите имя"
+                    required
+            >
 
             <label for="phone">Номер телефона</label>
-            <input id="phone" name="phone" type="tel" placeholder="+7 (___) ___-__-__" required>
+            <input
+                    id="phone"
+                    name="phone"
+                    type="tel"
+                    placeholder="+7 (___) ___-__-__"
+                    required
+            >
 
             <label for="email">Электронная почта</label>
-            <input id="email" name="email" type="email" placeholder="example@mail.com" required>
+            <input
+                    id="email"
+                    name="email"
+                    type="email"
+                    placeholder="example@mail.com"
+                    required
+            >
 
             <label for="date">Предполагаемая дата</label>
-            <input id="date" name="date" type="date" required>
+            <input
+                    id="date"
+                    name="date"
+                    type="date"
+                    required
+            >
 
             <label for="message">Дополнительная информация</label>
-            <textarea id="message" name="message" placeholder="Расскажите подробнее о вашей идее"></textarea>
+            <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Расскажите подробнее о вашей идее"
+            ></textarea>
 
-            <button type="submit" class="primary-button">Отправить заявку ↗</button>
+            <button type="submit" class="primary-button">
+                Отправить заявку ↗
+            </button>
+
             <p id="formMessage" aria-live="polite"></p>
         </form>
     </section>
